@@ -7,7 +7,7 @@ app.get("/", (req, res) => {
 });
 
 app.get("/api", (req, res) => {
-  res.json({ message: "Hellor from the api endpoint!" });
+  res.json({ message: "Hello from the api endpoint!" });
 });
 
 const PORT = 3000;
